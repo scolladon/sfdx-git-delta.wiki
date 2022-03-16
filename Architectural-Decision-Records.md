@@ -5,6 +5,7 @@ An Architectural Decision (AD) is a software design choice that addresses a func
 # Ressources
 
 [ADR Template](https://github.com/scolladon/sfdx-git-delta/wiki/Architectural-Decision-Record-Template)
+
 [Model repository](https://github.com/adr/madr)
 
 # ADR logs
