@@ -11,3 +11,4 @@ An Architectural Decision (AD) is a software design choice that addresses a func
 # ADR logs
 
 * [2022 03 19 Use Map instead of Object](https://github.com/scolladon/sfdx-git-delta/wiki/2022-03-19-Use-Map-instead-of-Object)
+* [2022 03 19 Use xmlBuilder2 instead of xmlBuilder](https://github.com/scolladon/sfdx-git-delta/wiki/2022-03-19-Use-xmlBuilder2-instead-of-xmlBuilder)
