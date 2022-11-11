@@ -3,14 +3,14 @@
 * Status: accepted
 * Date: 2022-11-11
 
-Technical Story: #385
+Technical Story: [#385](https://github.com/scolladon/sfdx-git-delta/pull/385)
 
 ## Context and Problem Statement
 
 We noticed that we could not copy files when `--to` was different than `HEAD` because it would copy files at a different state (and could even copy file we do not want to be copied, for exemple content of static resources).
 So we made a rule specifying we cannot generate delta content when `--to` is different than `HEAD`.
 It was ok so far because 99.99% of our customer usage was from HEAD.
-Then came the #354 issue and so we created the enhancement request #355
+Then came the [#354](https://github.com/scolladon/sfdx-git-delta/issues/354) issue and so we created the enhancement request [#355](https://github.com/scolladon/sfdx-git-delta/issues/355)
 We also detected an issue with the current implementation using file system: it does not respect the `.gitignore` content.
 
 
@@ -69,6 +69,6 @@ We just do nothing, sorry for the 0.01% of our users
 
 ## Links <!-- optional -->
 
-* Pull Request: #385
-* Enhancement Request: #355
-* Issue: #354
+* Pull Request: [#385](https://github.com/scolladon/sfdx-git-delta/pull/385)
+* Enhancement Request: [#355](https://github.com/scolladon/sfdx-git-delta/issues/355)
+* Issue: [#354](https://github.com/scolladon/sfdx-git-delta/issues/354)
