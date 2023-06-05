@@ -40,3 +40,9 @@ The content of the file deployed can be stripped to contain only the element to 
 Per example, deploying only a `WorkflowRule` with a package.xml will not work if the `Workflow` container is not listed as well.
 
 We implemented a custom algorithm to add the inFile metadata container as well.
+
+## Do not add "not deletable via metadata API" members in the `destructiveChanges.xml`
+
+Some metadata types are deployable via metadata API but not deletable (example [`RecordType`](https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_recordtype.htm) and [Here](https://ideas.salesforce.com/s/idea/a0B8W00000GdeGKUAZ/allow-deletion-of-record-type-using-metadata-api))
+
+We implemented an [enhancement request](https://github.com/scolladon/sfdx-git-delta/issues/620) to deal with those kind of metadata.
